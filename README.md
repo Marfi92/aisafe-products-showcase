@@ -63,5 +63,3 @@ Real-time watchlist dashboard + 5-model Deep Learning & Machine Learning forecas
 Interested in a 15-minute live walkthrough, pilot, or early access?
 
 - **Email:** [gitvisualize.team@gmail.com](mailto:gitvisualize.team@gmail.com)
-- **Phone (Sweden):** `+46 73 706 89 44`
-- **GitHub:** [github.com/Marfi92/aisafe-products-showcase](https://github.com/Marfi92/aisafe-products-showcase)

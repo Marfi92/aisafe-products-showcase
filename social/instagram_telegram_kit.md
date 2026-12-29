@@ -49,6 +49,6 @@ All screenshots & overview:
 https://github.com/Marfi92/aisafe-products-showcase
 
 Want a quick demo or early access?
-Email: gitvisualize.team@gmail.com | Tel: +46 73 706 89 44
+Email: gitvisualize.team@gmail.com
 (Educational analytics demo only, not financial advice.)
 ```
