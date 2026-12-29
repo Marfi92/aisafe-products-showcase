@@ -40,9 +40,11 @@ See team status, GitHub/CI activity, tasks, and isolated customer feedback in on
 
 Real-time watchlist dashboard + 5-model Deep Learning & Machine Learning forecast explorer for Sweden (SEK), US, and EU markets.
 
-![AISafeTrade Live Monitor](images/04_aisafetrade_live_monitor.png)
+![AISafeTrade Live Candlestick & 6M Trend Charts](images/04_aisafetrade_live_charts.png)
 
 ![AISafeTrade 5-Model DL/ML Forecast](images/06_aisafetrade_plotly_forecast.png)
+
+![AISafeTrade Live Monitor](images/04_aisafetrade_live_monitor.png)
 
 ![AISafeTrade 10,000 SEK Planner](images/05_aisafetrade_dl_ml_planner.png)
 

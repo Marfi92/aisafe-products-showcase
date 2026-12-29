@@ -10,8 +10,8 @@ Use the high-res images in `images/` for your carousel / channel posts.
 1. `images/01_aisafeproduct_3d_safety_map.png`
 2. `images/02_gitvisualize_workspace.png`
 3. `images/03_customer_portal.png`
-4. `images/06_aisafetrade_plotly_forecast.png`
-5. `images/04_aisafetrade_live_monitor.png`
+4. `images/04_aisafetrade_live_charts.png`
+5. `images/06_aisafetrade_plotly_forecast.png`
 
 **Caption:**
 ```text
