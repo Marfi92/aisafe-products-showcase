@@ -42,6 +42,8 @@ Real-time watchlist dashboard + 5-model Deep Learning & Machine Learning forecas
 
 ![AISafeTrade Live Candlestick & 6M Trend Charts](images/04_aisafetrade_live_charts.png)
 
+![AISafeTrade 6M Projections & Action Panel](images/05_aisafetrade_projections_actions.png)
+
 ![AISafeTrade 5-Model DL/ML Forecast](images/06_aisafetrade_plotly_forecast.png)
 
 ![AISafeTrade Live Monitor](images/04_aisafetrade_live_monitor.png)
