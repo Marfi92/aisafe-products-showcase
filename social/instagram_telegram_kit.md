@@ -1,6 +1,6 @@
 # Instagram & Telegram Launch Posts (Ready to Copy-Paste)
 
-Use the high-res images in `images/` for your carousel / channel posts.
+Use the high-res images in `images/` (or `AISafe_Products_Showcase.pdf`) for your carousel / channel posts.
 
 ---
 
@@ -15,15 +15,13 @@ Use the high-res images in `images/` for your carousel / channel posts.
 
 **Caption:**
 ```text
-3 independent AI & data visualization tools — now live as free interactive demos!
+3 independent AI & data visualization tools built in Sweden — now open for private demos!
 
 1. AISafeProduct — 3D 6-step AI safety & compliance risk map (Data -> Storage -> VM -> MLflow -> LLM -> Product)
 2. GitVisualize — 3D team workspace + isolated customer feedback portal for software teams
 3. AISafeTrade — 5-model DL/ML educational stock analytics & live market dashboard (Sweden, US & EU)
 
-Try the live demos (link in bio / GitHub) or DM "DEMO" for a quick 10-minute walkthrough!
-
-Email: gitvisualize.team@gmail.com
+DM "DEMO" or email gitvisualize.team@gmail.com for a quick 15-minute live walkthrough!
 (AISafeTrade is for educational data analytics only, not financial advice.)
 
 #AISafety #MachineLearning #DeepLearning #DevOps #DataVisualization #GitHub #SwedenTech #StartupSweden #Python #AI
@@ -33,22 +31,19 @@ Email: gitvisualize.team@gmail.com
 
 ## Telegram Channel / Group Post (Short & Visual)
 
-Attach `01_aisafeproduct_3d_safety_map.png`, `02_gitvisualize_workspace.png`, and `06_aisafetrade_plotly_forecast.png` as a 3-photo album:
+Attach `AISafe_Products_Showcase.pdf` (or `01_aisafeproduct_3d_safety_map.png`, `02_gitvisualize_workspace.png`, and `04_aisafetrade_live_charts.png` as a 3-photo album):
 
 ```text
-Live Interactive Demos — 3 Visual AI Tools
+3 Visual AI & Data Tools — Open for Private Demos
 
 1) AISafeProduct — 3D 6-step AI safety guard across Data, Storage, VM, MLflow, LLM & Product
 2) GitVisualize — 3D team & GitHub workspace + isolated Customer Portal
-Live Demo: https://gitvisualize-aisafeproduct.onrender.com
-
 3) AISafeTrade — 5-model DL/ML educational stock analytics & 3M/6M Plotly forecast explorer
-Live Demo: https://us-stock-monitor-ans3.onrender.com
 
-All screenshots & overview:
+Visual overview & screenshots:
 https://github.com/Marfi92/aisafe-products-showcase
 
-Want a quick demo or early access?
+Want a quick 15-min live walkthrough or early access?
 Email: gitvisualize.team@gmail.com
 (Educational analytics demo only, not financial advice.)
 ```
