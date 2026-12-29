@@ -2,6 +2,9 @@
 
 Three independent software tools built in Sweden. Interactive public demos run on synthetic / public data — **request a walkthrough or early access below**.
 
+> **Instant Overview (0-second load):** View or download the [**1-Page Visual PDF Brochure**](AISafe_Products_Showcase.pdf).  
+> *Note: Free-tier live demos below require no login and take ~30 seconds to wake up on the first visit.*
+
 | Product | Focus | Live Demo |
 | --- | --- | --- |
 | **1. AISafeProduct** | 6-Step AI Safety & Compliance Guard | [Open Live Demo](https://gitvisualize-aisafeproduct.onrender.com) |
