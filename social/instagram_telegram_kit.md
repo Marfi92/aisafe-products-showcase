@@ -51,7 +51,7 @@ Custom Extensions for Startups & Enterprises:
 
 Request a private 15-min walkthrough or pilot:
 Email: gitvisualize.team@gmail.com
-Showcase: https://github.com/Marfi92/aisafe-products-showcase
+Website: https://marfi92.github.io/aisafe-products-showcase/
 ```
 
 ### Big-Company / Startup Outreach (LinkedIn / Email)
@@ -119,7 +119,7 @@ Custom Extensions for Teams & Enterprises:
 
 Request a private 15-min demo or team pilot:
 Email: gitvisualize.team@gmail.com
-Showcase: https://github.com/Marfi92/aisafe-products-showcase
+Website: https://marfi92.github.io/aisafe-products-showcase/
 ```
 
 ### Big-Company / Startup Outreach (LinkedIn / Email)
@@ -186,7 +186,7 @@ Custom B2B / Fintech Extensions:
 
 Inquiries & private walkthroughs:
 Email: gitvisualize.team@gmail.com
-Showcase: https://github.com/Marfi92/aisafe-products-showcase
+Website: https://marfi92.github.io/aisafe-products-showcase/
 (Educational data-analytics tool only — not personal financial advice.)
 ```
 
