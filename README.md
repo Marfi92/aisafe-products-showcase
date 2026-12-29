@@ -20,6 +20,7 @@ Interactive 3D risk map across **Data -> Storage -> VM -> ML/MLflow -> LLM -> Pr
 
 - Scores every layer with risk + uncertainty (`confirm`, `ignore`, or smart review queue).
 - Tracks upstream-to-downstream risk propagation across the full AI stack.
+- **Demo / Contact:** [Request Private Demo for AISafeProduct](mailto:gitvisualize.team@gmail.com?subject=Demo%20Request%20-%20AISafeProduct) (`gitvisualize.team@gmail.com`)
 
 ---
 
@@ -29,10 +30,9 @@ See team status, GitHub/CI activity, tasks, and isolated customer feedback in on
 
 ![GitVisualize 3D Team & Task Map](images/02_gitvisualize_workspace.png)
 
-![GitVisualize Customer Collaboration Portal](images/03_customer_portal.png)
-
 - Spinnable 3D workspace filtered by product, status, waiting list, or availability.
 - Isolated **Customer Portal** turns client feedback into internal team tasks automatically.
+- **Demo / Contact:** [Request Private Demo for GitVisualize](mailto:gitvisualize.team@gmail.com?subject=Demo%20Request%20-%20GitVisualize) (`gitvisualize.team@gmail.com`)
 
 ---
 
@@ -42,16 +42,9 @@ Real-time watchlist dashboard + 5-model Deep Learning & Machine Learning forecas
 
 ![AISafeTrade Live Candlestick & 6M Trend Charts](images/04_aisafetrade_live_charts.png)
 
-![AISafeTrade 6M Projections & Action Panel](images/05_aisafetrade_projections_actions.png)
-
-![AISafeTrade 5-Model DL/ML Forecast](images/06_aisafetrade_plotly_forecast.png)
-
-![AISafeTrade Live Monitor](images/04_aisafetrade_live_monitor.png)
-
-![AISafeTrade 10,000 SEK Planner](images/05_aisafetrade_dl_ml_planner.png)
-
 - Live USD/SEK tracking, technical scores, news tone, and streaming TradingView charts.
 - **5-model ensemble** (Deep MLP, 1D-CNN, Ridge, Random Forest, Gradient Boost) with 3M/6M Plotly forecast bands.
+- **Demo / Contact:** [Request Private Demo for AISafeTrade](mailto:gitvisualize.team@gmail.com?subject=Demo%20Request%20-%20AISafeTrade) (`gitvisualize.team@gmail.com`)
 
 > *Note: AISafeTrade is an educational data-analytics and visualization demo only — not personal financial advice or guaranteed returns.*
 
